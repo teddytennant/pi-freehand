@@ -1,0 +1,14 @@
+{
+  "name": "pi-freehand",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runs pi the way Microsoft Freehand works: one shell, a transcript the model can edit, one status line a turn",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension"],
+  "files": ["src", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "engines": { "node": ">=22.18" },
+  "pi": { "extensions": ["./src/index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "scripts": { "test": "node --test \"test/*.test.ts\"" }
+}
