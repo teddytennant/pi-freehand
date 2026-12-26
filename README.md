@@ -5,7 +5,7 @@ Makes [pi](https://pi.dev) work the way [Microsoft Freehand](https://github.com/
 ## Install
 
 ```sh
-pi install git:git@github.com:teddytennant/pi-freehand
+pi install https://github.com/teddytennant/pi-freehand
 ```
 
 It is on as soon as it's installed. `/freehand off` puts pi's own prompt and file tools back, `/freehand on` returns, and `/freehand status` prints the transcript path.
